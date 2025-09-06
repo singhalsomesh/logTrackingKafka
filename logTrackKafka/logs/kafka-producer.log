@@ -1,0 +1,3 @@
+2025-09-05 23:29:56.644 [kafka-producer-network-thread | logTrackKafka-producer-1] INFO  [com.example.logTrackKafka.service.LogProducerService] - Successfully sent log message to Kafka - Topic: spring-logs, Partition: 0, Offset: 0
+2025-09-05 23:31:14.805 [kafka-producer-network-thread | logTrackKafka-producer-1] INFO  [com.example.logTrackKafka.service.LogProducerService] - Successfully sent log message to Kafka - Topic: spring-logs, Partition: 1, Offset: 0
+2025-09-05 23:31:40.591 [kafka-producer-network-thread | logTrackKafka-producer-1] INFO  [com.example.logTrackKafka.service.LogProducerService] - Successfully sent log message to Kafka - Topic: spring-logs, Partition: 1, Offset: 1

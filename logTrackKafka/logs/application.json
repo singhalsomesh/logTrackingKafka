@@ -1,0 +1,25 @@
+Starting LogTrackKafkaApplication using Java 17.0.10 with PID 99185 (/home/somesh/Downloads/logTrackKafka/build/classes/java/main started by somesh in /home/somesh/Downloads/logTrackKafka)
+No active profile set, falling back to 1 default profile: "default"
+Initializing ProtocolHandler ["http-nio-8080"]
+Starting service [Tomcat]
+Starting Servlet engine: [Apache Tomcat/10.1.44]
+Initializing Spring embedded WebApplicationContext
+Starting ProtocolHandler ["http-nio-8080"]
+Started LogTrackKafkaApplication in 1.629 seconds (process running for 2.198)
+Starting LogTrackKafkaApplication using Java 17.0.10 with PID 99384 (/home/somesh/Downloads/logTrackKafka/build/classes/java/main started by somesh in /home/somesh/Downloads/logTrackKafka)
+No active profile set, falling back to 1 default profile: "default"
+Initializing ProtocolHandler ["http-nio-8070"]
+Starting service [Tomcat]
+Starting Servlet engine: [Apache Tomcat/10.1.44]
+Initializing Spring embedded WebApplicationContext
+Starting ProtocolHandler ["http-nio-8070"]
+Started LogTrackKafkaApplication in 1.303 seconds (process running for 1.737)
+Starting LogTrackKafkaApplication using Java 17.0.10 with PID 99687 (/home/somesh/Downloads/logTrackKafka/build/classes/java/main started by somesh in /home/somesh/Downloads/logTrackKafka)
+No active profile set, falling back to 1 default profile: "default"
+Initializing ProtocolHandler ["http-nio-8079"]
+Starting service [Tomcat]
+Starting Servlet engine: [Apache Tomcat/10.1.44]
+Initializing Spring embedded WebApplicationContext
+Starting ProtocolHandler ["http-nio-8079"]
+Started LogTrackKafkaApplication in 1.498 seconds (process running for 2.291)
+Initializing Spring DispatcherServlet 'dispatcherServlet'
